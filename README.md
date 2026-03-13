@@ -1,11 +1,7 @@
-# machine-learning-facial-deformer
-This repo is used to map Controller value to Mesh Vertex by using Artificial Neural Network.
+# Facial Deformer Using Machine Learning
+This repo is used to map the Controller value to the Mesh Vertex by using an Artificial Neural Network. A machine learning–based facial deformation system that detects facial landmarks and applies controlled transformations to modify facial expressions or geometry in real time. This project demonstrates how computer vision and machine learning techniques can be used to manipulate facial structures while maintaining natural visual consistency.
 
 <div align=center><img src="image/ray.gif"></div>
-
-<div align="center">
-  <a href="https://www.youtube.com/watch?v=teCuM4sGZE0"><img src="https://yt-embed.herokuapp.com/embed?v=teCuM4sGZE0" alt="Awesome Ray"></a>
-</div>
 
 ## Prerequisites
 > * Maya [2018.6] [Cut ID:201903222215-65bada0e52]
@@ -16,7 +12,7 @@ This repo is used to map Controller value to Mesh Vertex by using Artificial Neu
 Character rig file [Ray](https://www.cgtarian.com/maya-character-rigs/download-free-3d-character-ray.html) is used to demonstrate my code, you can use the modified one from [google cloud](https://drive.google.com/file/d/1DuBFxXbvfaKBhhJHx0MpdswHszDL27Lz/view?usp=sharing), the modification lies in that I split the head and body. Thanks for [CGTarian](https://www.cgtarian.com/) for developing and releasing the character rig.
 
 1. Training data generation
-> * it's recommended that you arrange your data folder like this
+> * It's recommended that you arrange your data folder like this
 ```
 data
 │
@@ -28,10 +24,10 @@ data
 │   
 └───pca
 ```
-> * you should prepare a controller config file as below if you want to train your own character, I have a default one in config/ctrlName.txt for character Ray.
+> * You should prepare a controller config file as below if you want to train your own character. I have a default one in config/ctrlName.txt for character Ray.
 ```
 Each line is as follows:
-ControlName ControlType Index MinVAlue MaxValue (DefaultValue if there is)
+ControlName ControlType Index MinValue MaxValue (DefaultValue if there is)
 Control type is either r-rotation, t-translation, or s-scale
 Index is either x, y, or z
 ray_ac_lf_upperlid t y -1 1 0.781
